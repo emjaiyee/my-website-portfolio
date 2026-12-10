@@ -48,6 +48,75 @@
     border: none;
 }
 
+/* === DOWNLOAD SECTION === */
+.download-section {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.download-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    background-color: #262626;
+    border: 1px solid #333333;
+    border-radius: 16px;
+    padding: 24px 30px;
+}
+
+.download-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.download-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #8C8C8C;
+}
+
+.download-card h2 {
+    text-align: left;
+    font-size: 22px;
+    color: #E0E0E0;
+}
+
+.download-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    padding: 13px 18px;
+    border-radius: 50px;
+    background-color: #E0E0E0;
+    color: #1A1A1A;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.download-button:hover {
+    transform: translateY(-2px);
+    color: #ee2400;
+}
+
+@media (max-width: 768px) {
+    .download-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .download-button {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
 /* === TWO-COLUMN DETAILS LAYOUT === */
 .project-details {
     display: grid;
