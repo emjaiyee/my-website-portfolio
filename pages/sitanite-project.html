@@ -93,16 +93,12 @@
                 </div>
             </div>
 
-            <!-- RIGHT COLUMN: Responsibilities -->
-            <div class="details-card responsibilities">
-                <h2>Responsibilities</h2>
-                <ul>
-                    <li>Authored and structured the Game Design Document (GDD), maintaining clarity across core sections and final layout.</li>
-                    <li>Managed project roadmap and coordinated deliverable milestones across core phases.</li>
-                    <li>Controlled project scope to ensure features remained achievable within production timelines.</li>
-                    <li>Established project management workflows, leading daily standups and sprint reviews to maintain cross-disciplinary alignment between departments</li>
-                    <li>Directed overall game design vision, aligning core player loops early in development with the overarching narrative.</li>
-                </ul>
+            <!-- RIGHT COLUMN: Game Overview -->
+            <div class="details-card overview-details">
+                <h2>Game Overview</h2>
+                <p>
+                    <strong>Sitanite: A World Below</strong> is a 2D isometric roguelike dungeon crawler where the player must dive into the fractured depths of Asterra. Inspired by games like Hades and Diablo II. Explore the ancient underworld long sealed away from the surface. As fractures tear open between the two realms, it unleashed dark corruption and Sitan's legions into the land of the living. Step into the boots of a descender, venture into the depths, and fight to seal the rift and its source.
+                </p>
             </div>
 
             <!-- Independent document card below Responsibilities -->
@@ -119,14 +115,67 @@
 
         </section>
 
-        <!-- GAME OVERVIEW -->
-        <section class="full-width-section">
-            <h2>Game Overview</h2>
-            <div class="overview-card">
-                <p>
-                    <strong>Sitanite: A World Below</strong> is a 2D isometric roguelike dungeon crawler where the player must dive into the fractured depths of Asterra. Inspired by games like Hades and Diablo II. Explore the ancient underworld long sealed away from the surface. As fractures tear open between the two realms, it unleashed dark corruption and Sitan's legions into the land of the living. Step into the boots of a descender, venture into the depths, and fight to seal the rift and its source.
-                </p>
+        <!-- RESPONSIBILITIES & LEARNING -->
+        <section class="project-details split-section">
+            <div class="details-card responsibilities">
+                <h2>Responsibilities</h2>
+                <ul>
+                    <li>Authored and structured the Game Design Document (GDD), maintaining clarity across core sections and final layout.</li>
+                    <li>Managed project roadmap and coordinated deliverable milestones across core phases.</li>
+                    <li>Controlled project scope to ensure features remained achievable within production timelines.</li>
+                    <li>Established project management workflows, leading daily standups and sprint reviews to maintain cross-disciplinary alignment between departments</li>
+                    <li>Directed overall game design vision, aligning core player loops early in development with the overarching narrative.</li>
+                </ul>
             </div>
+
+            <div class="details-card learning-card">
+                <h2>What I Learned</h2>
+                <ul>
+                    <li>Learned to coordinate a production roadmap and keep multidisciplinary work aligned across project milestones.</li>
+                    <li>Developed a better understanding of scope control and prioritizing achievable deliverables within a deadline.</li>
+                    <li>Strengthened my ability to balance producer responsibilities while collaborating closely with design and development teams.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- TWO-COLUMN LEARNING & IMPROVEMENTS SECTION -->
+        <section class="project-details reflective-section">
+
+            <!-- WHAT I HOPE TO IMPROVE -->
+            <div class="details-card improvement-card">
+                <h2>Improvement Plan</h2>
+                <div class="improvement-table-wrapper">
+                    <table class="improvement-table">
+                        <tbody>
+                            <tr class="areas-row">
+                                <th scope="col"></th>
+                                <th scope="col">UI Design</th>
+                                <th scope="col">Map Progression &amp; Navigation</th>
+                                <th scope="col">Visual Sorting Layer</th>
+                                <th scope="col">Item Consistency</th>
+                                <th scope="col">Combat Feel</th>
+                            </tr>
+                            <tr>
+                                <th scope="row">Why it needs improvement</th>
+                                <td>Readability and visual hierarchy need to be clearer across menus and in-game screens.</td>
+                                <td>Routes and dungeon progression need to be easier to understand.</td>
+                                <td>Character and environment overlaps need more consistent handling.</td>
+                                <td>Item presentation, effects, and reward readability should be standardized.</td>
+                                <td>Impact feedback and combat response need to feel more satisfying.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">How I intend to do it</th>
+                                <td>Run UI reviews and iterate on layout, typography, contrast, and iconography.</td>
+                                <td>Use stronger landmarks, clearer pathing, and repeated map playtests.</td>
+                                <td>Define sorting rules and test isometric overlap cases against scene layers.</td>
+                                <td>Create shared item definitions and visual standards, then audit rewards and inventory.</td>
+                                <td>Gather playtest feedback and tune timing, hit effects, sound, and camera response.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
         </section>
 
         <!-- SCREENSHOTS GALLERY -->
@@ -146,33 +195,6 @@
                     <img src="/images/sitanite/4.jpg" alt="Playtesting">
                 </div>
             </div>
-        </section>
-
-        <!-- TWO-COLUMN LEARNING & IMPROVEMENTS SECTION -->
-        <section class="project-details reflective-section">
-            
-            <!-- LEFT COLUMN: What I Learned -->
-            <div class="details-card learning-card">
-                <h2>What I Learned</h2>
-                <ul>
-                    <li><strong>Project Management</strong> Gained hands-on experience handling plane detection, surface anchoring, and lighting estimation on Android devices.</li>
-                    <li><strong>Mobile Optimization:</strong> Reduced draw calls and asset memory overhead to sustain target frame rates on mid-range hardware.</li>
-                    <li><strong>Cross-Functional Workflow:</strong> Balanced Project Management duties alongside active code implementation and visual asset design.</li>
-                </ul>
-            </div>
-
-            <!-- RIGHT COLUMN: What I Hope to Improve -->
-            <div class="details-card improvement-card">
-                <h2>What needs improvement & how i'll do it</h2>
-                <ul>
-                    <li><strong>UI Design -</strong> Implement depth-texture-based occlusion so virtual objects render realistically behind physical obstacles.</li>
-                    <li><strong>Map Progression & Navigation -</strong> Create enhanced assets and additional 3D models, a variety of treasures.</li>
-                    <li><strong>Visual Sorting Layer -</strong> Add shared AR spatial anchors to allow simultaneous multi-device interaction in the same space.</li>
-                    <li><strong>Item Consistency -</strong> Shift from pre-set marker coordinates to procedurally mapped spatial targets based on surrounding terrain.</li>
-                    <li><strong>Combat Feel -</strong> Add shared AR spatial anchors to allow simultaneous multi-device interaction in the same space.</li>
-                </ul>
-            </div>
-
         </section>
 
     </main>
