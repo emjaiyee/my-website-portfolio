@@ -107,7 +107,7 @@
                     <span class="download-label">Project documentation</span>
                     <h2>Game Design Document</h2>
                 </div>
-                <a href="PLACEHOLDER_GDD_PATH.pdf" download>
+                <a href="/images/sitanite/Sitanite - Game Design Document.pdf" download>
                     <span>Download Document</span>
                     <span aria-hidden="true">↓</span>
                 </a>
@@ -124,16 +124,16 @@
                     <li>Managed project roadmap and coordinated deliverable milestones across core phases.</li>
                     <li>Controlled project scope to ensure features remained achievable within production timelines.</li>
                     <li>Established project management workflows, leading daily standups and sprint reviews to maintain cross-disciplinary alignment between departments</li>
-                    <li>Directed overall game design vision, aligning core player loops early in development with the overarching narrative.</li>
                 </ul>
             </div>
 
             <div class="details-card learning-card">
                 <h2>What I Learned</h2>
                 <ul>
+                    <li>Improved my ability to track project alignment with game design vision. </li>
                     <li>Learned to coordinate a production roadmap and keep multidisciplinary work aligned across project milestones.</li>
                     <li>Developed a better understanding of scope control and prioritizing achievable deliverables within a deadline.</li>
-                    <li>Strengthened my ability to balance producer responsibilities while collaborating closely with design and development teams.</li>
+                    <li>Strengthened my ability to balance producer responsibilities while collaborating closely with the developing team.</li>
                 </ul>
             </div>
         </section>
@@ -151,25 +151,25 @@
                                 <th scope="col"></th>
                                 <th scope="col">UI Design</th>
                                 <th scope="col">Map Progression &amp; Navigation</th>
-                                <th scope="col">Visual Sorting Layer</th>
-                                <th scope="col">Item Consistency</th>
+                                <th scope="col">AI Behavior</th>
                                 <th scope="col">Combat Feel</th>
+                                <th scope="col">Difficulty Scaling</th>
                             </tr>
                             <tr>
                                 <th scope="row">Why it needs improvement</th>
-                                <td>Readability and visual hierarchy need to be clearer across menus and in-game screens.</td>
-                                <td>Routes and dungeon progression need to be easier to understand.</td>
-                                <td>Character and environment overlaps need more consistent handling.</td>
-                                <td>Item presentation, effects, and reward readability should be standardized.</td>
-                                <td>Impact feedback and combat response need to feel more satisfying.</td>
+                                <td>Tends to feel clunky, looks underdeveloped and visual elements need to be clearer and consistent.</td>
+                                <td>Routes and dungeon layout is difficult to traverse, and passageways are difficult to spot.</td>
+                                <td>Enemy behavior feels repetitive, movement and attacks are predictable and easy to read.</td>
+                                <td>Impact feedback needs to feel rewarding and combat response feels sloppy.</td>
+                                <td>Difficulty feedback is scarce, buffed enemies lacks visual identity, environment feels passive.</td>
                             </tr>
                             <tr>
                                 <th scope="row">How I intend to do it</th>
-                                <td>Run UI reviews and iterate on layout, typography, contrast, and iconography.</td>
-                                <td>Use stronger landmarks, clearer pathing, and repeated map playtests.</td>
-                                <td>Define sorting rules and test isometric overlap cases against scene layers.</td>
-                                <td>Create shared item definitions and visual standards, then audit rewards and inventory.</td>
-                                <td>Gather playtest feedback and tune timing, hit effects, sound, and camera response.</td>
+                                <td>Stick to a visual aligned with the game theme, define a balanced color palette, clear typography and iconography, then run UI reviews.</td>
+                                <td>Use identifying landmarks, clearer pathways. For passageways, implement feedbacks (lighting, particles, audio cues, and dedicated pointer), then repeated map playtests.</td>
+                                <td>Define movement and attack patterns based on enemy type. Implement unique behaviors such as distancing, strafing, flocking, erratic timing to have variations.</td>
+                                <td>Tune timing registry and collider impact, hit flash effect, and knockback. For player hit, implement subtle camera stagger.</td>
+                                <td>Manipulate enemy scale, radiate particles based on element, set outlines to emphasize enemy rank. Introduce environmental hazards, adding additional player tension.</td>
                             </tr>
                         </tbody>
                     </table>
